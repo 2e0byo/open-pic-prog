@@ -1,4 +1,6 @@
 {
+  # See
+  # http://openprog.altervista.org/
   description = "Packaging for the Open Programmer.";
 
   inputs = {
